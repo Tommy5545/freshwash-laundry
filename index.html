@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FreshWash Laundry menyediakan layanan laundry praktis, bersih, dan terpercaya.">
+
+    <title>FreshWash Laundry | Fresh Clothes, Fresh Day!</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#beranda" class="logo">
+                FreshWash<span>.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#harga">Daftar Harga</a></li>
+                <li><a href="#pemesanan">Pemesanan</a></li>
+                <li><a href="#daftar-pesanan">Daftar Pesanan</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <a href="#pemesanan" class="nav-button">
+                Pesan Sekarang
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="beranda" class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    LAUNDRY SERVICE
+                </span>
+
+                <h1>
+                    Pakaian Bersih,<br>
+                    Hari Lebih <span>Fresh!</span>
+                </h1>
+
+                <p>
+                    Nikmati layanan laundry yang praktis,
+                    bersih, dan terpercaya. Kami siap
+                    membantu menjaga pakaianmu tetap segar
+                    setiap hari.
+                </p>
+
+                <a href="#layanan" class="primary-button">
+                    Lihat Layanan
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="tentang" class="about section">
+
+            <div class="section-heading">
+
+                <span>TENTANG KAMI</span>
+
+                <h2>Kenalan dengan FreshWash</h2>
+
+                <p>
+                    FreshWash Laundry hadir untuk memberikan
+                    solusi perawatan pakaian yang mudah,
+                    nyaman, dan berkualitas.
+                </p>
+
+                <p>
+                    Dengan berbagai pilihan layanan laundry,
+                    kami berkomitmen membantu pelanggan
+                    menjaga kebersihan dan kerapian pakaian
+                    dengan proses yang praktis dan harga
+                    yang terjangkau.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICE SECTION -->
+        <section id="layanan" class="services section">
+
+            <div class="section-heading">
+
+                <span>LAYANAN KAMI</span>
+
+                <h2>Pilih Layanan Laundry</h2>
+
+                <p>
+                    Berbagai pilihan layanan untuk memenuhi
+                    kebutuhan pakaianmu.
+                </p>
+
+            </div>
+
+            <div id="service-list" class="service-list">
+
+                <!-- Data layanan dimuat menggunakan AJAX -->
+
+            </div>
+
+        </section>
+
+
+        <!-- PRICE SECTION -->
+        <section id="harga" class="pricing section">
+
+            <div class="section-heading">
+
+                <span>DAFTAR HARGA</span>
+
+                <h2>Harga Transparan dan Terjangkau</h2>
+
+                <p>
+                    Pilih layanan sesuai kebutuhan dengan
+                    harga yang jelas dan estimasi pengerjaan
+                    yang sesuai.
+                </p>
+
+            </div>
+
+            <div id="price-list">
+
+                <!-- Daftar harga dimuat menggunakan AJAX -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SECTION -->
+        <section id="pemesanan" class="order section">
+
+            <div class="section-heading">
+
+                <span>PEMESANAN</span>
+
+                <h2>Pesan Laundry Sekarang</h2>
+
+                <p>
+                    Isi formulir berikut untuk melakukan
+                    pemesanan layanan laundry.
+                </p>
+
+            </div>
+
+            <div class="order-container">
+
+                <form id="order-form">
+
+                    <!-- Nama Pelanggan -->
+                    <div class="form-group">
+
+                        <label for="customer-name">
+                            Nama Lengkap *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            placeholder="Masukkan nama lengkap"
+                        >
+
+                    </div>
+
+
+                    <!-- Nomor Telepon -->
+                    <div class="form-group">
+
+                        <label for="customer-phone">
+                            Nomor Telepon *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            placeholder="Contoh: 081234567890"
+                        >
+
+                    </div>
+
+
+                    <!-- Jenis Layanan -->
+                    <div class="form-group">
+
+                        <label for="customer-service">
+                            Jenis Layanan *
+                        </label>
+
+                        <select id="customer-service">
+
+                            <option value="">
+                                Pilih layanan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Berat Cucian -->
+                    <div class="form-group">
+
+                        <label for="customer-weight">
+                            Berat Cucian (Kg) *
+                        </label>
+
+                        <input
+                            type="number"
+                            id="customer-weight"
+                            min="1"
+                            placeholder="Masukkan berat cucian"
+                        >
+
+                    </div>
+
+
+                    <!-- Tanggal Pemesanan -->
+                    <div class="form-group">
+
+                        <label for="customer-date">
+                            Tanggal Pemesanan *
+                        </label>
+
+                        <input
+                            type="date"
+                            id="customer-date"
+                        >
+
+                    </div>
+
+
+                    <!-- Alamat -->
+                    <div class="form-group">
+
+                        <label for="customer-address">
+                            Alamat *
+                        </label>
+
+                        <textarea
+                            id="customer-address"
+                            placeholder="Masukkan alamat lengkap"
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Catatan Tambahan -->
+                    <div class="form-group">
+
+                        <label for="customer-note">
+                            Catatan Tambahan
+                        </label>
+
+                        <textarea
+                            id="customer-note"
+                            placeholder="Catatan jika ada (opsional)"
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Tombol Submit -->
+                    <button type="submit" class="primary-button">
+                        Kirim Pesanan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER LIST SECTION -->
+        <section id="daftar-pesanan" class="orders section">
+
+            <div class="section-heading">
+
+                <span>DATA PESANAN</span>
+
+                <h2>Daftar Pesanan Pelanggan</h2>
+
+                <p>
+                    Lihat dan kelola data pesanan yang telah
+                    dimasukkan melalui formulir pemesanan.
+                </p>
+
+            </div>
+
+            <div id="order-list">
+
+                <!-- Data pesanan ditampilkan menggunakan JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="kontak" class="contact section">
+
+            <div class="section-heading">
+                <span>HUBUNGI KAMI</span>
+                <h2>Kami Siap Membantu</h2>
+                <p>
+                    Punya pertanyaan atau ingin mengetahui lebih lanjut
+                    tentang layanan FreshWash Laundry? Hubungi kami melalui
+                    informasi kontak berikut.
+                </p>
+            </div>
+
+            <div class="contact-container">
+
+                <!-- ALAMAT -->
+                <article class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Alamat Kami</h3>
+                    <p>FreshWash Laundry</p>
+                    <p>Jl. Melati No. 10, Serang, Banten.</p>
+                </article>
+
+                <!-- KONTAK -->
+                <article class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Kontak Kami</h3>
+                    <p>WhatsApp: 0838-9734-4987</p>
+                    <p>Email: freshwash@gmail.com</p>
+                    <a href="mailto:freshwash@gmail.com">
+                        Kirim Email
+                    </a>
+                </article>
+
+                <!-- JAM OPERASIONAL -->
+                <article class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Sabtu</p>
+                    <p>08.00 - 20.00 WIB</p>
+                    <p>Minggu dan Hari Libur: Tutup</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>FreshWash<span>.</span></h3>
+
+            <p>
+                Fresh Clothes, Fresh Day!
+            </p>
+
+            <p>
+                Solusi laundry praktis, bersih,
+                dan terpercaya.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 FreshWash Laundry.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

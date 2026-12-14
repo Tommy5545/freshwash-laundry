@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nama": "Cuci Reguler",
+        "deskripsi": "Layanan cuci dan setrika pakaian dengan hasil bersih dan rapi.",
+        "harga": 7000,
+        "estimasi": "2-3 Hari",
+        "kategori": "Reguler"
+    },
+    {
+        "id": 2,
+        "nama": "Cuci Express",
+        "deskripsi": "Layanan laundry cepat untuk pakaian yang ingin segera digunakan.",
+        "harga": 12000,
+        "estimasi": "1 Hari",
+        "kategori": "Express"
+    },
+    {
+        "id": 3,
+        "nama": "Cuci dan Setrika",
+        "deskripsi": "Pakaian dicuci, dikeringkan, dan disetrika hingga rapi.",
+        "harga": 9000,
+        "estimasi": "2 Hari",
+        "kategori": "Premium"
+    },
+    {
+        "id": 4,
+        "nama": "Setrika Saja",
+        "deskripsi": "Layanan menyetrika pakaian agar lebih halus dan siap digunakan.",
+        "harga": 5000,
+        "estimasi": "1-2 Hari",
+        "kategori": "Setrika"
+    },
+    {
+        "id": 5,
+        "nama": "Cuci Bed Cover",
+        "deskripsi": "Perawatan khusus untuk bed cover agar bersih dan segar.",
+        "harga": 20000,
+        "estimasi": "3-4 Hari",
+        "kategori": "Khusus"
+    },
+    {
+        "id": 6,
+        "nama": "Cuci Sepatu",
+        "deskripsi": "Membersihkan sepatu dari kotoran agar terlihat bersih kembali.",
+        "harga": 25000,
+        "estimasi": "3-4 Hari",
+        "kategori": "Khusus"
+    }
+]
