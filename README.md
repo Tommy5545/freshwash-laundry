@@ -41,19 +41,23 @@ Website ini dikembangkan menggunakan HTML, CSS, JavaScript, dan jQuery dengan ta
 - GitHub
 
 ## 6. Struktur Folder
-```text
 freshwash-laundry/
+│
 ├── index.html
 ├── README.md
 ├── css/
-│   └── style.css
 ├── js/
-│   └── script.js
 ├── data/
-│   └── layanan.json
-└── assets/
-    └── images/
-```
+├── assets/
+│   └── images/
+│
+└── screenshots/
+    ├── beranda.png
+    ├── tentang.png
+    ├── layanan.png
+    ├── harga.png
+    ├── pemesanan.png
+    └── daftar-pesanan.png
 
 ## 7. Cara Menjalankan Website
 1. Clone atau download repository FreshWash Laundry.
