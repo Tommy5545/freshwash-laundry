@@ -101,6 +101,10 @@ Catatan: Gunakan Live Server agar proses pengambilan data JSON melalui AJAX dapa
 ### 8.5 Halaman Daftar Pesanan
 ![Halaman Daftar Pesanan](screenshots/daftar-pesanan.png)
 
+### Dokumentasi Tampilan Mobile
+
+![Beranda FreshWash Laundry versi Mobile](screenshots/mobile-beranda.png)
+
 ## 9. Video Tutorial
 Link video tutorial: [Masukkan link video]
 
