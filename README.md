@@ -42,8 +42,6 @@ Website ini dikembangkan menggunakan HTML, CSS, JavaScript, dan jQuery dengan ta
 
 ## 6. Struktur Folder
 
-## 6. Struktur Folder
-
 ```text
 freshwash-laundry/
 │
