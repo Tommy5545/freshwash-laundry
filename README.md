@@ -64,7 +64,22 @@ freshwash-laundry/
 Catatan: Gunakan Live Server agar proses pengambilan data JSON melalui AJAX dapat berjalan.
 
 ## 8. Dokumentasi Website
+## 8. Dokumentasi Website
 
+### 8.1 Halaman Beranda dan Tentang
+![Halaman Beranda dan Tentang](screenshots/beranda-tentang.png)
+
+### 8.2 Halaman Layanan
+![Halaman Layanan](screenshots/layanan.png)
+
+### 8.3 Halaman Daftar Harga
+![Halaman Daftar Harga](screenshots/harga.png)
+
+### 8.4 Halaman Pemesanan
+![Halaman Pemesanan](screenshots/pemesanan.png)
+
+### 8.5 Halaman Daftar Pesanan
+![Halaman Daftar Pesanan](screenshots/daftar-pesanan.png)
 
 ## 9. Video Tutorial
 Link video tutorial: [Masukkan link video]
