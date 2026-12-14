@@ -67,7 +67,7 @@ Catatan: Gunakan Live Server agar proses pengambilan data JSON melalui AJAX dapa
 ## 8. Dokumentasi Website
 
 ### 8.1 Halaman Beranda dan Tentang
-![Halaman Beranda dan Tentang](screenshots/beranda-tentang.png)
+![Halaman Beranda dan Tentang](screenshots/beranda.png)
 
 ### 8.2 Halaman Layanan
 ![Halaman Layanan](screenshots/layanan.png)
