@@ -109,4 +109,4 @@ Catatan: Gunakan Live Server agar proses pengambilan data JSON melalui AJAX dapa
 https://youtu.be/UAEJ2cerpos?is=Rx5-PGVXQZw5ERzS
 
 ## 10. Link Website
-Link website: [Masukkan link GitHub Pages jika sudah dipublikasikan]
+https://tommy5545.github.io/freshwash-laundry/
