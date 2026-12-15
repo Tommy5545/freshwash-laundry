@@ -106,7 +106,7 @@ Catatan: Gunakan Live Server agar proses pengambilan data JSON melalui AJAX dapa
 ![Beranda FreshWash Laundry versi Mobile](screenshots/mobile-beranda.png)
 
 ## 9. Video Tutorial
-Link video tutorial: [Masukkan link video]
+https://youtu.be/UAEJ2cerpos?is=Rx5-PGVXQZw5ERzS
 
 ## 10. Link Website
 Link website: [Masukkan link GitHub Pages jika sudah dipublikasikan]
